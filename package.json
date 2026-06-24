@@ -1,0 +1,29 @@
+{
+  "name": "notebooklm-zotero-pipeline",
+  "version": "1.0.0",
+  "description": "Pipeline MCP: Zotero → PDFs Relevantes → Cuaderno en NotebookLM",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "crear-cuaderno": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "analizar:menisco": "tsx src/scripts/analyze-menisco.ts",
+    "analizar:colecciones": "tsx src/scripts/analizar-colecciones.ts"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "conf": "^13.0.0",
+    "pino": "^9.0.0",
+    "pino-pretty": "^11.0.0",
+    "playwright": "^1.61.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.42",
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0"
+  }
+}
